@@ -3272,6 +3272,7 @@ const (
 	ErrorPipelineCompileRequiredEXT             Result = PipelineCompileRequired
 	ErrorInvalidVideoStdParametersKHR           Result = -1000299000
 	ErrorCompressionExhaustedEXT                Result = -1000338000
+	ErrorIncompatibleApplicationDriverStateNV   Result = -1000432000
 	IncompatibleShaderBinaryEXT                 Result = 1000482000
 	ErrorIncompatibleShaderBinaryEXT            Result = IncompatibleShaderBinaryEXT
 	PipelineBinaryMissingKHR                    Result = 1000483000
@@ -3374,6 +3375,8 @@ func (v Result) Error() string {
 		return "ErrorInvalidVideoStdParametersKHR"
 	case ErrorCompressionExhaustedEXT:
 		return "ErrorCompressionExhaustedEXT"
+	case ErrorIncompatibleApplicationDriverStateNV:
+		return "ErrorIncompatibleApplicationDriverStateNV"
 	case IncompatibleShaderBinaryEXT:
 		return "IncompatibleShaderBinaryEXT"
 	case PipelineBinaryMissingKHR:
@@ -4619,6 +4622,9 @@ const (
 	StructureTypeAccelerationStructureGeometryLinearSweptSpheresDataNV               StructureType = 1000429009
 	StructureTypeAccelerationStructureGeometrySpheresDataNV                          StructureType = 1000429010
 	StructureTypePhysicalDeviceLinearColorAttachmentFeaturesNV                       StructureType = 1000430000
+	StructureTypePhysicalDeviceApplicationDriverStateFeaturesNV                      StructureType = 1000432000
+	StructureTypePhysicalDeviceApplicationDriverStatePropertiesNV                    StructureType = 1000432001
+	StructureTypeApplicationDriverStateRestoreInfoNV                                 StructureType = 1000432002
 	StructureTypePhysicalDeviceShaderMaximalReconvergenceFeaturesKHR                 StructureType = 1000434000
 	StructureTypePhysicalDeviceImageCompressionControlSwapchainFeaturesEXT           StructureType = 1000437000
 	StructureTypePhysicalDeviceImageProcessingFeaturesQCOM                           StructureType = 1000440000
@@ -5059,6 +5065,15 @@ const (
 	StructureTypeBufferDeviceAddressAlignmentAllocateInfoVALVE                       StructureType = 1000709002
 	StructureTypePhysicalDeviceYcbcrImageMipmapsFeaturesNV                           StructureType = 1000714000
 	StructureTypeYcbcrImageMipmapsImageFormatPropertiesNV                            StructureType = 1000714001
+	StructureTypePhysicalDeviceVideoEncodeDownsampledPicturesFeaturesNV              StructureType = 1000715000
+	StructureTypeVideoEncodeDownsampledPicturesCapabilitiesNV                        StructureType = 1000715001
+	StructureTypeVideoEncodeQualityLevelDownsampledPicturesPropertiesNV              StructureType = 1000715002
+	StructureTypeVideoEncodeDownsampledPicturesInfoNV                                StructureType = 1000715003
+	StructureTypeVideoEncodeDownsampledPicturesSessionCreateInfoNV                   StructureType = 1000715005
+	StructureTypeVideoEncodeDownsampledPictureImageCreateInfoNV                      StructureType = 1000715006
+	StructureTypePhysicalDeviceVideoEncodeRateLimitedQuantizationMapFeaturesNV       StructureType = 1000717000
+	StructureTypeVideoEncodeRateLimitedQuantizationMapCapabilitiesNV                 StructureType = 1000717001
+	StructureTypeVideoEncodeRateLimitedQuantizationMapInfoNV                         StructureType = 1000717002
 	StructureTypePhysicalDeviceHdrSmpteSt209450FeaturesGOOGLE                        StructureType = 1000718000
 	StructureTypeHdrSmpteSt209450GOOGLE                                              StructureType = 1000718001
 	StructureTypeSurfaceCapabilitiesHdrSmpteSt209450GOOGLE                           StructureType = 1000718002
